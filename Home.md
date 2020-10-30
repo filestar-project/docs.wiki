@@ -10,3 +10,4 @@
 * [算力迁移](./算力迁移)
 * [社区治理](./社区治理)
 * [开发计划](./开发计划)
+* [SIP](https://github.com/filestar-project/sip/issues)
