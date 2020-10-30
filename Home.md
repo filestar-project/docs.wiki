@@ -2,8 +2,9 @@
 
 主要链接：
 * [官网](https://filestar.net/zh)
-* [白皮书](https://filestar.net/filestar-whitepaper-zh.pdf)
 * [浏览器](https://filestar.info/zh)
+* [白皮书](https://filestar.net/filestar-whitepaper-zh.pdf)
+* [设计理念](./设计理念)
 * [主网启动](./主网启动)
 * [部署节点](./部署节点)
 * [挖矿教程](./挖矿教程)
