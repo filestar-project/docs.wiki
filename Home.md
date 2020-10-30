@@ -4,7 +4,7 @@
 * [官网](https://filestar.net/zh)
 * [白皮书](https://filestar.net/filestar-whitepaper-zh.pdf)
 * [浏览器](https://filestar.info/zh)
-* 部署节点
+* [部署节点](/部署节点)
 * 挖矿教程
 * 空投细则
 * 算力迁移
