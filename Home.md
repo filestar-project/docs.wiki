@@ -6,6 +6,7 @@
 * 白皮书（[中文](https://filestar.net/filestar-whitepaper-zh.pdf)、[English](https://filestar.net/filestar-whitepaper-en.pdf)）
 * [设计理念](./设计理念)
 * [主网启动](./主网启动)
+* [空投计划](./空投计划)
 * [部署节点](./部署节点)
 * [挖矿教程](./挖矿教程)
 * [算力迁移](./算力迁移)
