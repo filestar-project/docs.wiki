@@ -1,6 +1,7 @@
 这是FileStar的wiki入口。你可以从这了解到FileStar的所有知识。
 
 主要链接：
+
 * [官网](https://filestar.net/zh)
 * [浏览器](https://filestar.info/zh)
 * 白皮书（[中文](https://filestar.net/filestar-whitepaper-zh.pdf)、[English](https://filestar.net/filestar-whitepaper-en.pdf)）
@@ -16,3 +17,4 @@
 * [社区治理](./社区治理)
 * [开发计划](./开发计划)
 * [SIP](https://github.com/filestar-project/sip/issues)
+* [Contribute](./Contribute)
