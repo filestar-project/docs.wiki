@@ -17,4 +17,5 @@
 * [社区治理](./社区治理)
 * [开发计划](./开发计划)
 * [SIP](https://github.com/filestar-project/sip/issues)
-* [8GiB-Sector-Phase2-随机性贡献教程](./8GiB-Sector-Phase2-随机性贡献教程)
+* 8GiB扇区
+  * [8GiB扇区随机性贡献教程](./8GiB扇区随机性贡献教程)
