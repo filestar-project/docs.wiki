@@ -33,7 +33,7 @@ cargo build --release --bin phase2
 ./phase2 contribute ./winning_poseidon_8gib__n_small_raw
 ```
 
-做出贡献后会生成下一轮贡献迭代的文件
+做出贡献后会生成下一轮贡献迭代的文件，然后通过文件传输方式传给下一位参与者。
 
 - `sdr_poseidon_8gib__n+1_small_raw`
 - `window_poseidon_8gib__n+1_small_raw`
