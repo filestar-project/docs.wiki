@@ -19,3 +19,4 @@
 * [SIP](https://github.com/filestar-project/sip/issues)
 * 8GiB扇区
   * [8GiB扇区随机性贡献教程](./8GiB扇区随机性贡献教程)
+  * [8GiB扇区benchmark结果](./8GiB扇区benchmark结果)
