@@ -15,7 +15,7 @@ cargo build --release --bin phase2
 
 ## 验证上一轮参数的正确性
 
-其中n为上一轮的序号，需要根据参数文件名进行选择。
+其中n为上一轮的序号，需要根据参数文件名进行选择。过程耗时近一天，可跳过这一步。
 
 ```sh
 ./phase2 verify ./sdr_poseidon_8gib__n_small_raw
@@ -25,7 +25,7 @@ cargo build --release --bin phase2
 
 ## phase2 贡献随机性
 
-如果验证没问题后, 就可以接着做下一轮贡献
+做下一轮贡献，过程耗时约一小时。
 
 ```sh
 ./phase2 contribute ./sdr_poseidon_8gib__n_small_raw
