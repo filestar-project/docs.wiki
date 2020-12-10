@@ -1,8 +1,19 @@
 # 介绍
 
-FileStar即将推出8GiB扇区。8GiB扇区的零知识证明参数生成过程中，可以由多位参与者来共同贡献随机性。当前我们正在由开发团队进行随机性的贡献，如果你愿意参与到贡献过程中来，欢迎联系开发团队。
+FileStar即将推出8GiB扇区。8GiB扇区的零知识证明参数生成过程中，可以由多位参与者来共同贡献随机性。当前我们正在由开发团队进行随机性的贡献，如果你愿意参与到贡献过程中来，需要拥有高性能的服务器和较大的带宽，然后联系开发团队获得参数文件并完成贡献操作。
 
-## 1. 验证上一轮参数的正确性
+## 编译程序
+```sh
+git clone https://github.com/filestar-project/rust-fil-proofs.git
+cd rust-fil-proofs/filecoin-proofs
+cargo build --release --bin phase2
+```
+
+## 获得文件
+
+请联系开发团队，提供一个你服务器的文件传输方式，我们会将约50GB的参数文件传过去。
+
+## 验证上一轮参数的正确性
 
 其中n为上一轮的序号，需要根据参数文件名进行选择。
 
@@ -12,7 +23,7 @@ FileStar即将推出8GiB扇区。8GiB扇区的零知识证明参数生成过程�
 ./phase2 verify ./winning_poseidon_8gib__n_small_raw
 ```
 
-## 2. phase2 贡献随机性
+## phase2 贡献随机性
 
 如果验证没问题后, 就可以接着做下一轮贡献
 
