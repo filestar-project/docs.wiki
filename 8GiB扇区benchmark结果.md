@@ -1,3 +1,4 @@
+```
 CPU Intel(R) Xeon(R) CPU E5-2697R v4 @ 2.30GHz
 MEMORY 256G
 GPU GeForce RTX 3080 (一张)
@@ -20,10 +21,10 @@ compute window post proof (cold): 8m40.360712278s
 compute window post proof (hot): 8m21.978087646s
 verify window post proof (cold): 7.018119079s
 verify window post proof (hot): 74.608929ms
-
+```
 
 ***
-
+```
 Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz
 MEMORY 256G
 No GPU
@@ -46,3 +47,4 @@ compute window post proof (cold): 31m1.102804342s
 compute window post proof (hot): 26m8.154066406s
 verify window post proof (cold): 8.626733239s
 verify window post proof (hot): 99.654665ms
+```
