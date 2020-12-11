@@ -38,3 +38,11 @@ cargo build --release --bin phase2
 - `sdr_poseidon_8gib__n+1_small_raw`
 - `window_poseidon_8gib__n+1_small_raw`
 - `winning_poseidon_8gib__n+1_small_raw`
+
+## 生成贡献后签名文件
+
+```sh
+gpg -a -o sdr_poseidon_8gib__n+1_small_raw.contrib.sig --detach-sign sdr_poseidon_8gib__n+1_small_raw.contrib
+gpg -a -o window_poseidon_8gib__n+1_small_raw.contrib.sig --detach-sign window_poseidon_8gib__n+1_small_raw.contrib
+gpg -a -o winning_poseidon_8gib__n+1_small_raw.contrib.sig --detach-sign winning_poseidon_8gib__n+1_small_raw.contrib
+```
