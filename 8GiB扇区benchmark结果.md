@@ -24,6 +24,7 @@ verify window post proof (hot): 74.608929ms
 ```
 
 ***
+
 ```
 Intel(R) Xeon(R) CPU E5-2697 v3 @ 2.60GHz
 MEMORY 256G
@@ -48,6 +49,8 @@ compute window post proof (hot): 26m8.154066406s
 verify window post proof (cold): 8.626733239s
 verify window post proof (hot): 99.654665ms
 ```
+
+***
 
 ```
 AMD Ryzen Threadripper 3970X 32-Core Processor
