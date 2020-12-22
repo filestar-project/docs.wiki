@@ -48,3 +48,28 @@ compute window post proof (hot): 26m8.154066406s
 verify window post proof (cold): 8.626733239s
 verify window post proof (hot): 99.654665ms
 ```
+
+```
+AMD Ryzen Threadripper 3970X 32-Core Processor
+MEMORY 256G
+GPU GeForce RTX 3090 (一张)
+results (v27) (8589934592)
+seal: addPiece: 2m23.052856748s (57.27 MiB/s)
+seal: preCommit phase 1: 23m53.644404618s (5.714 MiB/s)
+seal: preCommit phase 2: 2m46.174129464s (49.3 MiB/s)
+seal: commit phase 1: 421.044999ms (19 GiB/s)
+seal: commit phase 2: 47m42.300995058s (2.862 MiB/s)
+seal: verify: 19.882177ms
+unseal: 23m3.348631409s  (5.922 MiB/s)
+
+generate candidates: 115.824µs (67.45 TiB/s)
+compute winning post proof (cold): 2.04358816s
+compute winning post proof (hot): 1.909111396s
+verify winning post proof (cold): 41.87102ms
+verify winning post proof (hot): 10.252215ms
+
+compute window post proof (cold): 6m44.732188132s
+compute window post proof (hot): 6m29.688379024s
+verify window post proof (cold): 5.271774163s
+verify window post proof (hot): 41.626693ms
+```
